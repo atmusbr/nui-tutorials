@@ -1,6 +1,6 @@
 <script setup>
 import { computed, onMounted, ref } from "vue";
-import BrandMark from "@icons/BrandMark.vue";
+import Scribble from "@icons/Scribble.vue";
 import Dialog from "@components/Dialog.vue";
 import MapViewer from "@components/MapViewer.vue";
 import { useNuiEvent } from "@composables/useNuiEvent";
@@ -68,7 +68,7 @@ onMounted(() => {
         class="absolute z-0 top-0 left-0 size-full bg-default pointer-events-none"
       >
         <div class="opacity-50">
-          <BrandMark
+          <Scribble
             class="absolute -top-[25rem] -left-[17.5rem] w-[50rem] h-[50rem] opacity-5"
             :class="theme.grayscale ? 'text-white' : 'text-main'"
           />
@@ -80,7 +80,7 @@ onMounted(() => {
                 : 'bg-shadow-circle'
             "
           />
-          <BrandMark
+          <Scribble
             class="absolute -top-[29.5rem] -left-[25rem] w-[50rem] h-[50rem]"
             :class="
               theme.grayscale ? 'text-white opacity-50' : 'text-main'
@@ -94,7 +94,7 @@ onMounted(() => {
                 : 'bg-shadow-circle'
             "
           />
-          <BrandMark
+          <Scribble
             class="absolute -bottom-[14.5rem] -right-[12rem] w-[50rem] h-[50rem] opacity-5"
             :class="theme.grayscale ? 'text-white' : 'text-main'"
           />
@@ -106,7 +106,7 @@ onMounted(() => {
                 : 'bg-shadow-circle'
             "
           />
-          <BrandMark
+          <Scribble
             class="absolute -bottom-[12.5rem] -right-[5.75rem] w-[36rem] h-[35rem]"
             :class="
               theme.grayscale ? 'text-white opacity-50' : 'text-main'
